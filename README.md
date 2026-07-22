@@ -70,12 +70,3 @@ I’m exploring:
   <img src="https://img.shields.io/badge/PDF%20Engineering-F97316?style=flat-square" alt="PDF engineering" />
   <img src="https://img.shields.io/badge/Automation-8B5CF6?style=flat-square" alt="Automation" />
 </p>
-
-## More
-
-If you want this profile to be more personal, the next best additions are:
-
-- a short bio line about who you are professionally
-- a few non-LayoutLingo projects
-- links to a website, blog, or portfolio
-- contact links if you want to be reachable
